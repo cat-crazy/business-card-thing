@@ -1,4 +1,5 @@
-Cost: $2.00 USD from JLCPCB
+Cost: $2.00 USD from JLCPCB for old version
+26.60 for new
 
 price kind of varries a little
 
